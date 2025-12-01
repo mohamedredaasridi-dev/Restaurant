@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asridi Restaurant - Authentic Cuisine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#hero" class="logo">Asridi Restaurant</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Experience Authentic Moroccan Cuisine</h1>
+                <p>A journey of flavors in the heart of the city.</p>
+                <a href="#menu" class="btn">View Our Menu</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>Our Story</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Welcome to Asridi Restaurant, where culinary tradition meets modern elegance. Our journey began with a passion for sharing the rich, vibrant flavors of Moroccan cuisine. We use time-honored recipes passed down through generations, crafted with the freshest local ingredients. Join us for an unforgettable dining experience.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="image/tea.jpg" alt="Moroccan Tea">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="container">
+                <h2 class="text-center">Our Menu</h2>
+                <div class="menu-grid">
+                    <!-- Appetizers -->
+                    <div class="menu-item">
+                        <img src="image/couscous.jpg" alt="Couscous">
+                        <h3>Royal Couscous</h3>
+                        <p>A magnificent platter of fluffy couscous with tender lamb, chicken, and merguez sausage.</p>
+                        <span class="price">50 DH</span>
+                    </div>
+                    <!-- Main Courses -->
+                    <div class="menu-item">
+                        <img src="image/tagin.jpg" alt="Tagine">
+                        <h3>Lamb Tagine</h3>
+                        <p>Slow-cooked lamb with prunes and almonds, simmered in a fragrant blend of spices.</p>
+                        <span class="price">40 DH</span>
+                    </div>
+                    <!-- Desserts -->
+                    <div class="menu-item">
+                        <img src="image/tagin2.jpg" alt="Chicken Tagine">
+                        <h3>Chicken Tagine</h3>
+                        <p>Tender chicken slow-cooked with preserved lemons and olives. A true Moroccan classic.</p>
+                        <span class="price">40 DH</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="gallery">
+            <div class="container">
+                <h2 class="text-center">Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="image/tagin.jpg" alt="Lamb Tagine"></div>
+                    <div class="gallery-item"><img src="image/couscous.jpg" alt="Royal Couscous"></div>
+                    <div class="gallery-item"><img src="image/tea.jpg" alt="Moroccan Tea"></div>
+                    <div class="gallery-item"><img src="image/tagin2.jpg" alt="Chicken Tagine"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2 class="text-center">Contact & Reservations</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Visit Us</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Culinary Lane, Flavor Town</p>
+                        <h3>Call Us</h3>
+                        <p><i class="fas fa-phone"></i> 212 700435618</p>
+                        <h3>Hours</h3>
+                        <p>Mon - Sat: 11am - 10pm</p>
+                        <p>Sun: 12pm - 9pm</p>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Make a Reservation</h3>
+                        <form>
+                            <input type="text" placeholder="Name" required>
+                            <input type="email" placeholder="Email" required>
+                            <input type="number" placeholder="Number of Guests" min="1" required>
+                            <input type="date" required>
+                            <button type="submit" href="https://wa.me/+212700435618" class="btn">Book a Table</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-tripadvisor"></i></a>
+            </div>
+            <p>&copy; 2025 Asridi Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
